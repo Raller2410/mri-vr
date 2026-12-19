@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "mri-vr-2.slnx"
+    "dotnet.defaultSolution": "mri-vr.slnx"
 }
